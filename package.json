@@ -48,7 +48,7 @@
   "author": "Andrew Horowitz",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/andrewdhorowitz/sealed-token-auth.git"
+    "url": "git+https://github.com/andrewhorowitz-dev/opensource-sealed-token-auth.git"
   },
-  "homepage": "https://github.com/andrewdhorowitz/sealed-token-auth#readme"
+  "homepage": "https://github.com/andrewhorowitz-dev/opensource-sealed-token-auth#readme"
 }
