@@ -1,4 +1,6 @@
 # sealed-token-auth
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fandrewhorowitz-dev%2Fopensource-sealed-token-auth.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Fandrewhorowitz-dev%2Fopensource-sealed-token-auth?ref=badge_shield)
+
 
 A connection-authentication protocol whose server stores only **locked rows**.
 At rest, the server cannot read a row, cannot search for a row by token ID,
@@ -257,3 +259,6 @@ through a host-backed store; duplicate registration.
 ## License
 
 MIT — see [LICENSE](./LICENSE).
+
+
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fandrewhorowitz-dev%2Fopensource-sealed-token-auth.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Fandrewhorowitz-dev%2Fopensource-sealed-token-auth?ref=badge_large)
