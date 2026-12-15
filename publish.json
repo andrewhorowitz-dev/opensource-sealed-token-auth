@@ -1,0 +1,17 @@
+{
+  "private_hosts": [],
+  "project": "Sealed Token Auth",
+  "public_urls": {
+    "demo": null,
+    "docs": null,
+    "interactive": null,
+    "site": null
+  },
+  "section": {
+    "blurb": "Sealed Token Auth \u2014 a connection-authentication protocol whose server stores only locked rows; a row unlocks transiently, in memory, for one request only, and only when that request carries a valid signature.",
+    "family_visible": false,
+    "group": "shared-infrastructure",
+    "include": true
+  },
+  "status": "public"
+}
